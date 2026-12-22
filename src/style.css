@@ -180,6 +180,9 @@ h2 { margin: 0; color: var(--ink); font-size: clamp(2.5rem, 4.5vw, 4.5rem); lett
 
 .process-section { padding: 76px 62px 86px; background: var(--cream); border-top: 1px solid var(--line); }
 .process-heading { margin-bottom: 48px; }
+.process-intro { max-width: 1000px; margin: -12px auto 52px; padding-left: 0; color: var(--ink-soft); font-size: 1.05rem; font-style: italic; line-height: 1.6; }
+.art-banner { max-width: 760px; margin: 64px auto 0; padding: 0; }
+.art-banner img { display: block; width: 100%; height: auto; box-shadow: 0 18px 40px rgba(32, 59, 52, 0.08); }
 .process-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1000px; margin: 0 auto; }
 .process-item { min-height: 210px; padding: 0 30px 0 0; border-right: 1px solid var(--line); }
 .process-item + .process-item { padding-left: 30px; }
@@ -255,6 +258,7 @@ h2 { margin: 0; color: var(--ink); font-size: clamp(2.5rem, 4.5vw, 4.5rem); lett
   .benefit-item:nth-child(n + 3) { border-top: 1px solid var(--line); }
   .process-section { padding: 58px 24px 66px; }
   .process-row { grid-template-columns: 1fr; }
+  .art-banner { margin-top: 40px; }
   .process-item, .process-item + .process-item { min-height: auto; padding: 24px 0 30px; border-right: 0; border-top: 1px solid var(--line); }
   .process-item:first-child { border-top: 0; padding-top: 0; }
   .process-number { margin-bottom: 22px; }
